@@ -1,0 +1,34 @@
+<section class="valentine-hero">
+  <div class="container text-center">
+    <div class="hero-card shadow-lg">
+      <p class="eyebrow">Hey love, quick question...</p>
+      <h1 class="display-5 fw-bold">Will you be my Valentine? ❤️</h1>
+      <p class="lead text-muted">
+        I promise there will be cozy vibes, cute memories, and lots of snacks.
+      </p>
+
+      <div class="button-stage">
+        <button
+          type="button"
+          class="btn btn-lg btn-love me-3"
+          (click)="goToMemories()"
+        >
+          YES 😍
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-lg btn-ghost"
+          [ngStyle]="noButtonStyle"
+          (mouseenter)="moveNoButton()"
+          (touchstart)="moveNoButton()"
+          (click)="preventNoClick($event)"
+        >
+          NO 🙄
+        </button>
+      </div>
+
+      <p class="hint">Psst... the NO button is super shy.</p>
+    </div>
+  </div>
+</section>
