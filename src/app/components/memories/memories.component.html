@@ -1,0 +1,28 @@
+<section class="memories-section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="eyebrow">You said YES!</p>
+      <h1 class="display-5 fw-bold">A few of my favorite memories with you</h1>
+      <p class="lead text-muted">
+        Here’s to the little moments that make my heart skip every single day.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4" *ngFor="let memory of memories">
+        <div class="memory-card h-100 shadow-sm">
+          <img [src]="memory.image" [alt]="memory.title" />
+          <div class="p-4">
+            <h5 class="fw-bold">{{ memory.title }}</h5>
+            <p class="mb-0 text-muted">{{ memory.caption }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="closing text-center mt-5">
+      <p class="lead">Let’s make a million more. 🌹</p>
+      <a class="btn btn-love" routerLink="/">Back to the question</a>
+    </div>
+  </div>
+</section>
